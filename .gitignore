@@ -1,0 +1,9 @@
+node_modules/
+data/
+dist/
+build/
+.env
+uploads/resumes/*
+!uploads/resumes/.gitkeep
+.DS_Store
+*.log
